@@ -21,15 +21,15 @@ body {
   margin: 40px;
   background: #fffff0;
   border-radius: 40px;
-  
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .nav_links li a {
   font-family: 'Public Sans';
   text-decoration: none;
   color: black;
-  text-align: center;
-  padding: 1px;
 }
 
 #logo {
